@@ -14,6 +14,10 @@
 package:get_x_ducafecat
 ```
 
+## 新 pub 地址
+
+https://pub.dev/packages/get_x_ducafecat
+
 ## 正文
 
 ![](https://raw.githubusercontent.com/jonataslaw/getx-community/master/get.png)
