@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:get/get.dart';
+import 'package:get_x_ducafecat/get.dart';
 
 import 'en_US.dart';
 import 'pt_BR.dart';

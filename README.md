@@ -1,3 +1,21 @@
+# GetX
+
+## 声明
+
+我们团队一直在用 Getx ，所以遇到问题会持续更新。
+
+本仓代码基于 jonataslaw Commits on Feb 17, 2026 基础上维护。
+
+本仓库永久 public ，欢迎 fork。
+
+注意包空间改成
+
+```dart
+package:get_x_ducafecat
+```
+
+## 正文
+
 ![](https://raw.githubusercontent.com/jonataslaw/getx-community/master/get.png)
 
 [![pub package](https://img.shields.io/pub/v/get.svg?label=get&color=blue)](https://pub.dev/packages/get)
@@ -125,7 +143,7 @@ dependencies:
 Import get in files that it will be used:
 
 ```dart
-import 'package:get/get.dart';
+import 'package:get_x_ducafecat/get.dart';
 ```
 
 # Counter App with GetX
@@ -341,7 +359,7 @@ Translations are kept as a simple key-value dictionary map.
 To add custom translations, create a class and extend `Translations`.
 
 ```dart
-import 'package:get/get.dart';
+import 'package:get_x_ducafecat/get.dart';
 
 class Messages extends Translations {
   @override
@@ -374,7 +392,7 @@ Text('singularKey'.trPlural('pluralKey', products.length, Args));
 #### Using translation with parameters
 
 ```dart
-import 'package:get/get.dart';
+import 'package:get_x_ducafecat/get.dart';
 
 
 Map<String, Map<String, String>> get keys => {

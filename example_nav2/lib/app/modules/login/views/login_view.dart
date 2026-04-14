@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:get/get.dart';
+import 'package:get_x_ducafecat/get.dart';
 
 import '../../../../services/auth_service.dart';
 import '../../../routes/app_pages.dart';

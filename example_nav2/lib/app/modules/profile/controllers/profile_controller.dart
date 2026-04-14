@@ -1,3 +1,3 @@
-import 'package:get/get.dart';
+import 'package:get_x_ducafecat/get.dart';
 
 class ProfileController extends GetxController {}

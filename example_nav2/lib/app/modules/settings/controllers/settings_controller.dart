@@ -1,4 +1,4 @@
-import 'package:get/get.dart';
+import 'package:get_x_ducafecat/get.dart';
 
 class SettingsController extends GetxController {
   final count = 0.obs;
